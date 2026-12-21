@@ -13,8 +13,8 @@ A local Python dashboard for people who want to automate job discovery, avoid du
 Requires Python 3.10+ on macOS or Linux. No paid API, account, or third-party package is required. Windows users can try WSL with manual scans. Native Windows is unsupported.
 
 ```bash
-git clone https://github.com/amitmishrakumar69-spec/amitjobs.git
-cd amitjobs
+git clone https://github.com/amitmishrakumar69-spec/applypilot-job-search-automation.git
+cd applypilot-job-search-automation
 python3 -m unittest -v
 python3 dashboard.py
 ```
