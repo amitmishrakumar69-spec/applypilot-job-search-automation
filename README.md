@@ -1,12 +1,12 @@
-# AmitJobs — Job Search Automation & Application Tracker
+# ApplyPilot — Job Search Automation & Application Tracker
 
 A local Python dashboard for people who want to automate job discovery, avoid duplicate applications and keep a private record of their search. Built by [Amit Mishra](https://github.com/amitmishrakumar69-spec).
 
-[Project page](https://amitmishrakumar69-spec.github.io/amitjobs/) · [Report an issue](https://github.com/amitmishrakumar69-spec/amitjobs/issues) · [MIT license](LICENSE)
+[Project page](https://amitmishrakumar69-spec.github.io/applypilot-job-search-automation/) · [Report an issue](https://github.com/amitmishrakumar69-spec/applypilot-job-search-automation/issues) · [MIT license](LICENSE)
 
-**Does AmitJobs auto-apply?** You review each listing and submit on the employer’s site. AmitJobs automates discovery, keyword ranking and tracking. It never logs in to recruiting sites, sends a résumé or submits applications.
+**Does ApplyPilot auto-apply?** You review each listing and submit on the employer’s site. ApplyPilot automates discovery, keyword ranking and tracking. It never logs in to recruiting sites, sends a résumé or submits applications.
 
-![AmitJobs dashboard showing sample applications, job filters and employer board controls](docs/dashboard.png)
+![ApplyPilot dashboard showing sample applications, job filters and employer board controls](docs/dashboard.png)
 
 ## Run locally
 
@@ -37,8 +37,8 @@ Edit boards.txt with one provider and board slug per line. Public feed adapters 
 ## Privacy and storage
 
 - Data lives in ~/.applypilot-job-search-automation-community, outside the repository. Use a separate OS account on shared machines. Files are local and unencrypted. Do not expose the loopback dashboard to the internet.
-- Optional email import reads selected direct links from .eml files in ~/.amitjobs-community/EmailAlerts. The app never connects to an inbox. Subjects and job URLs may contain private data. Check all links and receipt matches. Files over 5 MB and many redirection links are skipped.
-- Optional email drafts use ~/.amitjobs-community/resume.pdf. Edit the placeholder signature and review before sending. On Linux, open the generated file from the displayed path.
+- Optional email import reads selected direct links from .eml files in ~/.applypilot-job-search-automation-community/EmailAlerts. The app never connects to an inbox. Subjects and job URLs may contain private data. Check all links and receipt matches. Files over 5 MB and many redirection links are skipped.
+- Optional email drafts use ~/.applypilot-job-search-automation-community/resume.pdf. Edit the placeholder signature and review before sending. On Linux, open the generated file from the displayed path.
 - Automatic database snapshots keep up to 14 dates. Manual snapshots are retained until removed. They do not back up your email files, settings or résumé.
 - If Python on macOS reports a certificate error, use Install Certificates.command from the matching python.org installation. Keep certificate checks enabled.
 
