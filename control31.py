@@ -5,7 +5,7 @@ import jobs
 BASE = jobs.root
 DATA = jobs.data
 PROC = {}
-LABEL = {"boards": jobs.label, "mail": "org.amitjobs.community.mail"}
+LABEL = {"boards": jobs.label, "mail": "org.applypilot-job-search-automation.community.mail"}
 TITLE = {"boards": "Board scan", "mail": "Mail check"}
 
 
