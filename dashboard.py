@@ -131,10 +131,10 @@ def page(state, feedback=""):
         state = "new"
     out = [
         f"""<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
-    <title>AmitJobs · Job tracker</title><style>{style}#flash{{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);max-width:90%;background:#102748;color:white;z-index:9;box-shadow:0 6px 22px #14223c33;padding:15px 22px}}#flash[hidden]{{display:none}}
+    <title>Apply Pilot · Job tracker</title><style>{style}#flash{{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);max-width:90%;background:#102748;color:white;z-index:9;box-shadow:0 6px 22px #14223c33;padding:15px 22px}}#flash[hidden]{{display:none}}
 .ops{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,370px),1fr));gap:14px}}.ops section{{margin:0}}.mode{{float:right;padding:4px 11px;border-radius:16px;color:#16459e;background:#e6efff;font-weight:650}}.last{{font-size:13px;margin:10px 0 0}}button:disabled{{opacity:.65;cursor:wait}}#results article[hidden]{{display:none}}
 </style>
-    <header><div class=top><h1><span class=logo>AJ</span>AmitJobs</h1>
+    <header><div class=top><h1><span class=logo>AJ</span>Apply Pilot</h1>
     <small>Job search &nbsp; / &nbsp; Community edition &nbsp; · &nbsp; Local workspace</small></div></header>
     <main><nav id=stats class=stats aria-label="Filter by status">"""
     ]
