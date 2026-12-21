@@ -36,7 +36,7 @@ Edit boards.txt with one provider and board slug per line. Public feed adapters 
 
 ## Privacy and storage
 
-- Data lives in ~/.amitjobs-community, outside the repository. Use a separate OS account on shared machines. Files are local and unencrypted. Do not expose the loopback dashboard to the internet.
+- Data lives in ~/.applypilot-job-search-automation-community, outside the repository. Use a separate OS account on shared machines. Files are local and unencrypted. Do not expose the loopback dashboard to the internet.
 - Optional email import reads selected direct links from .eml files in ~/.amitjobs-community/EmailAlerts. The app never connects to an inbox. Subjects and job URLs may contain private data. Check all links and receipt matches. Files over 5 MB and many redirection links are skipped.
 - Optional email drafts use ~/.amitjobs-community/resume.pdf. Edit the placeholder signature and review before sending. On Linux, open the generated file from the displayed path.
 - Automatic database snapshots keep up to 14 dates. Manual snapshots are retained until removed. They do not back up your email files, settings or résumé.
