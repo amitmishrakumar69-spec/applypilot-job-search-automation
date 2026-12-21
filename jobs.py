@@ -6,14 +6,14 @@ from concurrent.futures import ThreadPoolExecutor
 
 os.umask(63)
 root = Path(__file__).resolve().parent
-data = Path(os.getenv("AJ_HOME", str(Path.home() / ".amitjobs-community")))
+data = Path(os.getenv("AJ_HOME", str(Path.home() / ".applypilot-job-search-automation-community")))
 data.mkdir(exist_ok=True)
 db = sqlite3.connect(data / "history.db", timeout=30)
 db.execute(
     "create table if not exists jobs(id integer primary key,k text unique,company text,title text,url text,detail text,status text,stamp text,source text)"
 )
 pdf = data / "resume.pdf"
-label = "org.amitjobs.community.scan"
+label = "org.applypilot-job-search-automation.community.scan"
 agent = Path.home() / "Library/LaunchAgents" / (label + ".plist")
 
 
